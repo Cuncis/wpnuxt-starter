@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your actual Nuxt frontend URL
+# Sitemap: https://your-nuxt-site.com/sitemap.xml
